@@ -82,6 +82,7 @@ See the license: https://www.gnu.org/licenses/gpl-3.0.txt
 
 ### 1.1.0 — 12 Apr 2026
 - Feature: Added optional "Send 503 status code" setting — uncheck to serve a 200 OK response for coming-soon or teaser pages.
+- Localization: Added Japanese, German, and Dutch translations.
 
 ### 1.0.0 — 5 Jan 2026
 - Feature: Added "Create Maintenance Page" button for one-click setup.
