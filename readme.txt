@@ -4,7 +4,7 @@ Donate link: https://themeist.com/plugins/build-mode/
 Tags: maintenance mode, maintenance page, coming soon page, under construction, coming soon
 Requires at least: 6.0
 Tested up to: 6.9
-Stable tag: 1.0.0
+Stable tag: 1.1.0
 Requires PHP: 7.4
 License: GPL-3.0
 License URI: http://www.gnu.org/licenses/gpl-3.0.txt
@@ -22,7 +22,7 @@ When Build Mode is active, only the content area of your chosen maintenance page
 - Choose any page as your custom **maintenance**, **coming‑soon** or **under‑construction** screen
 - **Five-Second Setup:** Click "Create Maintenance Page" to automatically generate a styled "Under Construction" page.
 - Logged‑in admins bypass maintenance mode automatically
-- Sends correct **503** and **Retry‑After** headers (SEO‑friendly)
+- Choose between **503 Service Unavailable** (maintenance windows) or **200 OK** (coming‑soon / teaser pages) — configurable via a simple setting
 - Lightweight and secure, built with WordPress best practices
 - Compatible with classic and block themes
 - Translation‑ready
@@ -61,7 +61,7 @@ Yes — use any page built with the Block Editor, Classic Editor or a page build
 Yes. Logged‑in users with the required capability (default: `manage_options`) bypass Build Mode.
 
 = Does this impact SEO? =
-No. Build Mode sends proper HTTP 503 + `Retry-After` headers (default: 24 hours) to signal temporary downtime.
+By default, Build Mode sends **HTTP 503 + `Retry-After`** headers to signal temporary downtime. If you're running a coming‑soon or teaser page and want search engines to index it normally, uncheck **"Send 503 status code"** in the settings to serve a `200 OK` response instead.
 
 = Can I use Build Mode for a coming‑soon or under‑construction page? =
 Yes. By selecting a specific page in the plugin settings, you can show a custom coming‑soon or under‑construction screen while you build or redesign your site.
@@ -92,6 +92,9 @@ Yes, Build Mode provides two filters.
 You can ask your question in the [WordPress.org Support Forum](https://wordpress.org/support/plugin/build-mode/)
 
 == Changelog ==
+
+= 1.1.0 – (12 Apr 2026) =
+* Feature: Added optional "Send 503 status code" setting — uncheck to serve a 200 OK response for coming-soon or teaser pages.
 
 = 1.0.0 – (5 Jan 2026) =
 * Feature: Added "Create Maintenance Page" button for one-click setup.

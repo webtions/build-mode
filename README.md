@@ -15,7 +15,7 @@ If this plugin helps you, please consider ⭐️ leaving a 5-star review on Word
 - One-click **toggle in the Admin Bar**
 - Pick any existing **Page** as the maintenance screen
 - Shows **only page content** (no theme header/footer/nav)
-- Sends proper **HTTP 503** status + **Retry-After** (defaults to 24h)
+- Choose between **HTTP 503** (maintenance windows) or **200 OK** (coming-soon / teaser pages) — configurable via a simple setting
 - Admins bypass automatically; capability is filterable
 - Works with classic & block themes
 - Lightweight, secure, PHPCS + PHPStan clean
@@ -79,6 +79,9 @@ See the license: https://www.gnu.org/licenses/gpl-3.0.txt
 
 <details>
 <summary><strong>View changelog</strong></summary>
+
+### 1.1.0 — 12 Apr 2026
+- Feature: Added optional "Send 503 status code" setting — uncheck to serve a 200 OK response for coming-soon or teaser pages.
 
 ### 1.0.0 — 5 Jan 2026
 - Feature: Added "Create Maintenance Page" button for one-click setup.
