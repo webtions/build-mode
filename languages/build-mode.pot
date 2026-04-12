@@ -2,14 +2,14 @@
 # This file is distributed under the GPL-3.0.
 msgid ""
 msgstr ""
-"Project-Id-Version: Build Mode 1.0.0\n"
+"Project-Id-Version: Build Mode 1.1.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/build-mode\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-01-05T04:39:50+00:00\n"
+"POT-Creation-Date: 2026-04-12T02:30:29+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.11.0\n"
 "X-Domain: build-mode\n"
@@ -18,7 +18,7 @@ msgstr ""
 #: build-mode.php
 #: includes/class-settings.php:60
 #: includes/class-settings.php:61
-#: includes/class-settings.php:229
+#: includes/class-settings.php:263
 msgid "Build Mode"
 msgstr ""
 
@@ -62,7 +62,7 @@ msgstr ""
 msgid "You do not have permission to perform this action."
 msgstr ""
 
-#: includes/class-frontend-guard.php:131
+#: includes/class-frontend-guard.php:138
 msgid "Maintenance page not found."
 msgstr ""
 
@@ -95,34 +95,46 @@ msgstr ""
 msgid "Maintenance Page"
 msgstr ""
 
-#: includes/class-settings.php:144
+#: includes/class-settings.php:105
+msgid "HTTP Status Code"
+msgstr ""
+
+#: includes/class-settings.php:157
+msgid "Send a 503 Service Unavailable status code to visitors (recommended for maintenance windows)."
+msgstr ""
+
+#: includes/class-settings.php:159
+msgid "Uncheck this for coming-soon or teaser pages where you want the page indexed normally (200 OK)."
+msgstr ""
+
+#: includes/class-settings.php:178
 msgid "When enabled, visitors will see the selected maintenance page."
 msgstr ""
 
-#: includes/class-settings.php:164
+#: includes/class-settings.php:198
 msgid "-- Select --"
 msgstr ""
 
-#: includes/class-settings.php:198
+#: includes/class-settings.php:232
 msgid "Edit Page"
 msgstr ""
 
-#: includes/class-settings.php:212
+#: includes/class-settings.php:246
 msgid "or"
 msgstr ""
 
-#: includes/class-settings.php:214
+#: includes/class-settings.php:248
 msgid "Create Maintenance Page"
 msgstr ""
 
-#: includes/class-settings.php:218
+#: includes/class-settings.php:252
 msgid "Choose a page to display to visitors while Build Mode is enabled."
 msgstr ""
 
-#: includes/class-settings.php:248
+#: includes/class-settings.php:282
 msgid "Permission denied"
 msgstr ""
 
-#: includes/class-settings.php:255
+#: includes/class-settings.php:289
 msgid "Onboarding class not found."
 msgstr ""
