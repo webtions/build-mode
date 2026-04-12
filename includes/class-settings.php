@@ -99,6 +99,15 @@ final class Themeist_Build_Mode_Settings {
 			'build_mode_main',
 			array( 'key' => 'maintenance_page_id' )
 		);
+
+		add_settings_field(
+			'send_503',
+			__( 'HTTP Status Code', 'build-mode' ),
+			array( $this, 'field_send_503_checkbox' ),
+			$this->option_key,
+			'build_mode_main',
+			array( 'key' => 'send_503' )
+		);
 	}
 
 	/**
@@ -122,7 +131,32 @@ final class Themeist_Build_Mode_Settings {
 			$sanitised['maintenance_page_id'] = 0;
 		}
 
+		// Default to 1 (on) so existing installs are unaffected on upgrade.
+		$sanitised['send_503'] = isset( $input['send_503'] ) ? 1 : 0;
+
 		return $sanitised;
+	}
+
+	/**
+	 * Render the 503 status code checkbox.
+	 *
+	 * @since 1.1.0
+	 *
+	 * @param array{key:string} $args Field args.
+	 */
+	public function field_send_503_checkbox( array $args ): void {
+		$options = get_option( $this->option_key, array() );
+		$key     = $args['key'];
+		// Default to true if the key has never been saved (upgrade path).
+		$checked = isset( $options[ $key ] ) ? ! empty( $options[ $key ] ) : true;
+
+		printf(
+			'<label><input type="checkbox" name="%1$s" value="1" %2$s /> %3$s</label>',
+			esc_attr( $this->option_key . '[' . $key . ']' ),
+			checked( $checked, true, false ),
+			esc_html__( 'Send a 503 Service Unavailable status code to visitors (recommended for maintenance windows).', 'build-mode' )
+		);
+		echo '<p class="description">' . esc_html__( 'Uncheck this for coming-soon or teaser pages where you want the page indexed normally (200 OK).', 'build-mode' ) . '</p>';
 	}
 
 	/**

@@ -115,13 +115,20 @@ final class Themeist_Build_Mode_Frontend_Guard {
 			return;
 		}
 
-		// Send headers (default 1 day; clamp to 60..1 day).
-		$retry_after = (int) apply_filters( 'build_mode_retry_after', DAY_IN_SECONDS );
-		$retry_after = max( 60, min( $retry_after, DAY_IN_SECONDS ) );
+		// Check whether the admin wants to send a 503 status code.
+		// Defaults to true so existing installs are unaffected on upgrade.
+		$options  = get_option( $this->option_key, array() );
+		$send_503 = isset( $options['send_503'] ) ? (bool) $options['send_503'] : true;
 
-		status_header( 503 );
-		if ( ! headers_sent() ) {
-			header( 'Retry-After: ' . $retry_after );
+		if ( $send_503 ) {
+			// Send 503 + Retry-After (default 1 day; clamp to 60 s .. 1 day).
+			$retry_after = (int) apply_filters( 'build_mode_retry_after', DAY_IN_SECONDS );
+			$retry_after = max( 60, min( $retry_after, DAY_IN_SECONDS ) );
+
+			status_header( 503 );
+			if ( ! headers_sent() ) {
+				header( 'Retry-After: ' . $retry_after );
+			}
 		}
 		nocache_headers();
 
