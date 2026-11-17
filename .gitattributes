@@ -28,7 +28,7 @@
 .vscode/                export-ignore
 composer.json           export-ignore
 composer.lock           export-ignore
-.deployignore           export-ignore
+.distignore             export-ignore
 .editorconfig           export-ignore
 .eslintignore           export-ignore
 .gitignore              export-ignore

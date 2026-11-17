@@ -78,10 +78,8 @@ dist/
 # Naming conventions for temporary or copied files
 # ─────────────────────────────
 * copy.*
-*copy*
 * old.*
 *-old.*
-.ignore
 
 # ─────────────────────────────
 # Project-specific files (not for public sharing)
