@@ -6,24 +6,27 @@
   "homepage": "https://themeist.com/plugins/wordpress/build-mode/",
   "license": "GPL-3.0-or-later",
   "require": {
-    "php": ">=7.4"
+    "php": ">=8.2"
   },
   "require-dev": {
     "php-parallel-lint/php-parallel-lint": "^1.3",
     "dealerdirect/phpcodesniffer-composer-installer": "^1.0",
     "wp-coding-standards/wpcs": "^3.0",
-    "phpstan/phpstan": "^1.11",
-    "szepeviktor/phpstan-wordpress": "^1.3",
+    "phpstan/phpstan": "^2.1",
+    "szepeviktor/phpstan-wordpress": "^2.0",
     "php-stubs/wordpress-stubs": "^6.8",
     "php-stubs/wordpress-tests-stubs": "^6.8",
     "phpstan/extension-installer": "^1.4",
-    "phpunit/phpunit": "^9.6"
+    "phpunit/phpunit": "^9.6",
+    "phpcompatibility/phpcompatibility-wp": "^2.1"
   },
   "scripts": {
-    "lint": "parallel-lint --exclude vendor .",
-    "check": "phpcs",
-    "fix": "phpcbf",
-    "analyze": "php -d memory_limit=2512M vendor/bin/phpstan analyze",
+    "lint": "parallel-lint -p php --exclude vendor .",
+    "standards:check": "phpcs",
+    "standards:fix": "phpcbf",
+    "check": "@standards:check",
+    "fix": "@standards:fix",
+    "analyze": "phpstan analyze --memory-limit=1G",
     "package": "git archive --format=zip --output=build-mode.zip HEAD",
     "test": "vendor/bin/phpunit",
     "make-pot": "wp i18n make-pot . languages/build-mode.pot --domain=build-mode --exclude=vendor,node_modules,.git"
