@@ -3,9 +3,9 @@
  * Plugin Name:       Build Mode
  * Plugin URI:        https://themeist.com/plugins/build-mode/#utm_source=wp-plugin&utm_medium=plugins-page&utm_campaign=build-mode
  * Description:       Maintenance Mode Without the Mess – Pick a page, and Build Mode takes care of the rest.
- * Version:           1.1.0
+ * Version:           1.1.1
  * Requires at least: 6.0
- * Requires PHP:      7.4
+ * Requires PHP:      8.2
  * Author:            Harish Chouhan
  * Author URI:        https://harishchouhan.com/
  * Author Email:      me@harishchouhan.com

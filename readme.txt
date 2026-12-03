@@ -3,8 +3,8 @@ Contributors: hchouhan, themeist
 Donate link: https://themeist.com/plugins/build-mode/
 Tags: maintenance mode, maintenance page, coming soon page, under construction, coming soon
 Requires at least: 6.0
-Tested up to: 7.1
-Stable tag: 1.1.0
+Tested up to: 7.2
+Stable tag: 1.1.1
 Requires PHP: 8.2
 License: GPL-3.0
 License URI: http://www.gnu.org/licenses/gpl-3.0.txt
@@ -92,6 +92,11 @@ Yes, Build Mode provides two filters.
 You can ask your question in the [WordPress.org Support Forum](https://wordpress.org/support/plugin/build-mode/)
 
 == Changelog ==
+
+= 1.1.1 – (3 Dec 2026) =
+* Fix: Icon alignment on the "Edit Page" button in settings.
+* Fix: "Requires PHP" in the plugin header now matches the readme (8.2).
+* Tested up to WordPress 7.2.
 
 = 1.1.0 – (12 Apr 2026) =
 * Feature: Added optional "Send 503 status code" setting — uncheck to serve a 200 OK response for coming-soon or teaser pages.
