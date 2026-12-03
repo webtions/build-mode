@@ -37,6 +37,11 @@ When Build Mode is active, only the content area of your chosen maintenance page
 
 https://www.youtube.com/watch?v=w8S94TE6FV4
 
+### Other plugins by Themeist
+- [Custom Favicon](https://wordpress.org/plugins/custom-favicon/): add your own favicon for the site, the Dashboard and the login page, with dark mode and SVG support.
+- [Custom Login Logo](https://wordpress.org/plugins/custom-login-logo/): replace the WordPress logo on the login page with your own.
+- [I Recommend This](https://wordpress.org/plugins/i-recommend-this/): let visitors like or recommend your posts with one click.
+
 == Screenshots ==
 
 1. Plugin Settings - One-click maintenance page setup.
