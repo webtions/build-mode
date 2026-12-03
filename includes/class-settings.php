@@ -227,7 +227,7 @@ final class Themeist_Build_Mode_Settings {
 				if ( $edit_url ) {
 					$page_is_valid = true;
 					printf(
-						' <a href="%s" class="button" target="_blank">%s <span class="dashicons dashicons-external" style="vertical-align: middle; line-height: 1; font-size: 18px; width: 18px; height: 18px;"></span></a>',
+						' <a href="%s" class="button" target="_blank" style="display: inline-flex; align-items: center; gap: 4px;">%s <span class="dashicons dashicons-external" style="font-size: 16px; width: 16px; height: 16px; line-height: 1;"></span></a>',
 						esc_url( $edit_url ),
 						esc_html__( 'Edit Page', 'build-mode' )
 					);
